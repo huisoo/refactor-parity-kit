@@ -1,0 +1,8 @@
+{
+  "fixture": "synthetic-reservations-v1",
+  "cases": [
+    {"id": "populated", "path": "/reservations", "expected_status": 200, "ignore": ["/requestId"]},
+    {"id": "empty", "path": "/reservations?day=empty", "expected_status": 200, "ignore": ["/requestId"]},
+    {"id": "missing", "path": "/reservations/missing", "expected_status": 404, "ignore": ["/requestId"]}
+  ]
+}
