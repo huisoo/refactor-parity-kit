@@ -1,5 +1,7 @@
 # Refactor Parity Kit (prototype)
 
+[한국어](README.ko.md)
+
 Review observable API changes after a refactor without having to run old and new code simultaneously. Use this as review evidence, not proof of program equivalence.
 
 ## Five-minute demo
